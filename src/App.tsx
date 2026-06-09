@@ -7,6 +7,7 @@ import { Home } from './pages/Home';
 import { Terms } from './pages/Terms';
 import { Privacy } from './pages/Privacy';
 import { ComplianceShield } from './pages/ComplianceShield';
+import { InsightsPump } from './pages/InsightsPump';
 import { solutionsData } from './data';
 import { Solution } from './types';
 
@@ -34,6 +35,7 @@ export default function App() {
           <Route path="/terms" element={<Terms />} />
           <Route path="/privacy" element={<Privacy />} />
           <Route path="/compliance-shield" element={<ComplianceShield />} />
+          <Route path="/insights/well-pump-short-cycling" element={<InsightsPump />} />
         </Routes>
 
         <Footer />
