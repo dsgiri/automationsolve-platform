@@ -1,8 +1,12 @@
 import { useState } from 'react';
-import { Hero } from './components/Hero';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { Navigation } from './components/Navigation';
-import { SolutionCard } from './components/SolutionCard';
+import { Footer } from './components/Footer';
 import { SolutionModal } from './components/SolutionModal';
+import { Home } from './pages/Home';
+import { Terms } from './pages/Terms';
+import { Privacy } from './pages/Privacy';
+import { ComplianceShield } from './pages/ComplianceShield';
 import { solutionsData } from './data';
 import { Solution } from './types';
 
@@ -21,40 +25,25 @@ export default function App() {
   };
 
   return (
-    <div className="w-full">
-      <Navigation onLoginClick={() => handleOpenModal('sitesentinel')} />
-      <main>
-        <Hero />
+    <BrowserRouter>
+      <div className="w-full flex flex-col min-h-screen">
+        <Navigation onLoginClick={() => handleOpenModal('sitesentinel')} />
         
-        <section id="suite" className="max-w-7xl mx-auto px-6 md:px-8 py-20 bg-slate-900/40 border border-slate-900 rounded-3xl mb-24 w-full">
-          <div className="max-w-3xl mb-16">
-            <h2 className="text-3xl md:text-5xl font-black mb-4 text-white hover:opacity-100">The A+ Suite</h2>
-            <p className="text-slate-400 text-base md:text-lg">
-              Ten modular, plug-and-play kits engineered for zero-configuration setup. Click any card below to view custom specifications, pricing, and step-by-step DIY installation guidelines.
-            </p>
-          </div>
+        <Routes>
+          <Route path="/" element={<Home onOpenModal={handleOpenModal} />} />
+          <Route path="/terms" element={<Terms />} />
+          <Route path="/privacy" element={<Privacy />} />
+          <Route path="/compliance-shield" element={<ComplianceShield />} />
+        </Routes>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
-            {Object.values(solutionsData).map((solution) => (
-              <SolutionCard 
-                key={solution.id} 
-                solution={solution} 
-                onClick={handleOpenModal} 
-              />
-            ))}
-          </div>
-        </section>
-      </main>
+        <Footer />
 
-      <footer className="max-w-7xl mx-auto px-8 py-20 text-center text-slate-600 border-t border-slate-900 w-full mt-auto">
-        <p>&copy; 2026 AutomationSolve. All rights reserved.</p>
-      </footer>
-
-      <SolutionModal 
-        solution={selectedSolution} 
-        isOpen={selectedSolution !== null} 
-        onClose={handleCloseModal} 
-      />
-    </div>
+        <SolutionModal 
+          solution={selectedSolution} 
+          isOpen={selectedSolution !== null} 
+          onClose={handleCloseModal} 
+        />
+      </div>
+    </BrowserRouter>
   );
 }

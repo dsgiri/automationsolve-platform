@@ -6,21 +6,21 @@ export const solutionsData: Record<string, Solution> = {
     title: "PulseGuard",
     category: "01 / Electrical & Pumps",
     icon: "⚡",
-    description: "PulseGuard analyzes the harmonic waveforms and current cycles of your motor. By learning the pump's signature baseline over the first 24 hours, it flags issues such as bearing friction, shaft imbalance, or dry-running risks well before structural failure.",
+    description: "PulseGuard monitors your motor's electrical heartbeat. It learns your pump's normal behavior over the first 24 hours, then alerts you to issues like bearing friction or dry-running long before a breakdown.",
     hardware: [
-      "1x Pre-configured ESP32-S3 IoT Gateway (IP66 Housing)",
-      "1x Clamp-on Non-invasive Split-Core Current Transformer",
-      "1x LTE-M Pre-paid SIM for reliable rural data sync"
+      "1x Smart Monitoring Hub (Weatherproof)",
+      "1x Clip-on Current Sensor (No wire cutting)",
+      "1x Cellular SIM for rural coverage"
     ],
     software: [
-      "Waveform phase distortion charts",
-      "Estimated remaining mechanical life indicators",
-      "SMS/Email emergency threshold override notifications"
+      "Power usage history charts",
+      "Remaining lifespan estimates",
+      "Emergency text message alerts"
     ],
     install: [
-      "Snap the split-core clamp around any single conductor power leg inside your breaker box (no wire slicing).",
-      "Mount the IP66 dynamic controller housing near the box using the integrated heavy magnet.",
-      "Scan the printed QR Code to associate the hardware with your dashboard account."
+      "Clip the sensor around any single power wire inside your breaker box.",
+      "Magnetically mount the weatherproof box nearby.",
+      "Scan the QR code to link it to your phone."
     ],
     price: "$249 + $25/mo"
   },
@@ -29,21 +29,21 @@ export const solutionsData: Record<string, Solution> = {
     title: "FlowWatch",
     category: "02 / Water & Resources",
     icon: "💧",
-    description: "Keep absolute surveillance over your water supply channels. FlowWatch provides continuous level tracking for open wells, stock tanks, and closed pressure mains, warning you before stock troughs go critically dry.",
+    description: "Keep an eye on your water supply without driving out to check. FlowWatch measures tank levels and pipeline flow, warning you before stock water runs dry.",
     hardware: [
-      "1x Ultrasonic Top-Mount Sump Probe (IP68 Waterproof)",
-      "1x Sub-Ghz Low-Power Long-Range Gateway Transmitter",
-      "1x Sealed 10-Year Lithium battery core pack"
+      "1x Waterproof Top-Mount Sensor",
+      "1x Long-Range Wireless Transmitter",
+      "1x 10-Year Battery Pack"
     ],
     software: [
-      "Daily fluid consumption metric models",
-      "Continuous drawdown & replenishment charts",
-      "Critical drought safety threshold rules alerts"
+      "Daily water usage tracking",
+      "Live water level charts",
+      "Low-water emergency alerts"
     ],
     install: [
-      "Bolt the top-mount ultrasonic sensor cluster to the top structure of your water tank.",
-      "Ensure the transducer face points straight down towards the center level of the liquid.",
-      "Slide the magnetic activation tag over the gateway to wake cellular sync protocols."
+      "Bolt the sensor to the top of your water tank.",
+      "Point the sensor straight down at the water.",
+      "Swipe the included magnetic tag over the box to turn it on."
     ],
     price: "$199 + $15/mo"
   },
@@ -52,21 +52,21 @@ export const solutionsData: Record<string, Solution> = {
     title: "GateLog",
     category: "03 / Perimeter Security",
     icon: "🛡️",
-    description: "Designed for boundary fences and high-importance ranch access points. GateLog uses heavy-duty, passive NFC markers on gate posts to ensure inspectors, employees, and utility technicians check in physically.",
+    description: "Simple access tracking for boundary gates. Uses heavy-duty, tap-to-scan tags so workers and contractors can prove they physically checked a location.",
     hardware: [
-      "5x Ruggedized CNC Machined Aluminum NFC Gate Medallions",
-      "All-weather mounting screws & anchor adhesive inserts",
-      "10x Heavy-Duty NFC keychain micro-tags for employees"
+      "5x Heavy-Duty Metal Gate Tags",
+      "All-weather mounting screws",
+      "10x Keychain tags for employees"
     ],
     software: [
-      "NFC handshake time stamp visual registers",
-      "Physical presence validation audits (GPS matching)",
-      "Technician field task verification checklists"
+      "Timestamped access logs",
+      "GPS-verified check-ins",
+      "Maintenance checklists"
     ],
     install: [
-      "Attach a GateLog medallion directly to your exterior boundary or utility gate post.",
-      "Assign the keychain tags to your trusted workers or regular utility contractor.",
-      "Instruct users to tap their smartphone screen when physically opening/closing gates."
+      "Screw the metal tag to your gate post.",
+      "Give the keychain tags to your team.",
+      "Workers tap the tag with their phone when opening the gate."
     ],
     price: "$89 One-time (No Subs)"
   },
@@ -75,21 +75,21 @@ export const solutionsData: Record<string, Solution> = {
     title: "TempShield",
     category: "04 / Environmental & Climate",
     icon: "🌡️",
-    description: "Maintain optimum safety ranges in critical climates. Monitor chicken houses, crop storage sheds, or sensitive server spaces and receive instant, low-latency threshold breaches.",
+    description: "Protect sensitive areas from extreme weather. Monitor chicken houses, barns, or greenhouses from anywhere and get immediate alerts if it gets too hot or freezing.",
     hardware: [
-      "3x Wireless Sub-1Ghz Ambient Temperature/Humidity Probes",
-      "1x Long-Distance receiver station (with backup battery)",
-      "USB configuration charging harness set"
+      "3x Wireless Temperature & Humidity Sensors",
+      "1x Long-Range Main Hub",
+      "Setup cables and power adapter"
     ],
     software: [
-      "Thermal mapping with micro-climate gradient tracking",
-      "Automated dew-point and freeze threshold warnings",
-      "Integration links for backup auxiliary generator triggers"
+      "Temperature history charts",
+      "Freeze and high-heat alerts",
+      "Backup generator triggers"
     ],
     install: [
-      "Hang the ambient probes at your critical zone checkpoints (calving stalls, barns, etc.).",
-      "Mount the master Hub controller in a sheltered, powered hub near utility connection points.",
-      "Select your target target safe range bounds directly via our web portal dashboards."
+      "Hang the wireless sensors in the areas you want to track.",
+      "Plug the main hub into a standard outlet nearby.",
+      "Set your safe temperature range in the app."
     ],
     price: "$159 + $10/mo"
   },
@@ -98,21 +98,21 @@ export const solutionsData: Record<string, Solution> = {
     title: "FenceLink",
     category: "05 / Perimeter & Control",
     icon: "🚧",
-    description: "FenceLink monitors the actual load pulse running along your high-tensile electric fencing. It flags dynamic ground faults (like falling tree branches or weeds) that normally drain standard energizers.",
+    description: "Stop walking the fence line to find faults. FenceLink connects to your electric fence and alerts your phone the moment voltage drops because of falling branches or shorts.",
     hardware: [
-      "1x Extreme-Voltage Isolation Grounding Probe System",
-      "1x Dynamic pulse signal logic interpreter board",
-      "Heavy duty outdoor UV-shielded cable bindings"
+      "1x High-Voltage Fence Monitor",
+      "1x Smart alert radio board",
+      "Outdoor UV-protected mounting straps"
     ],
     software: [
-      "Current-leak and ground short locate indicators",
-      "Daily voltage health charts",
-      "Alert parameters for critical system collapses"
+      "Ground fault locate tools",
+      "Daily voltage health history",
+      "Dead fence text alerts"
     ],
     install: [
-      "Clip the diagnostic input wire directly to any operational electric fence hot wire.",
-      "Insert the companion reference rod deep into structural damp earth nearby.",
-      "Power on and tap the local calibrate link to match your current fence configuration."
+      "Clip the monitor wire directly to your hot fence line.",
+      "Push the ground rod deep into damp dirt nearby.",
+      "Press the calibrate button to set your normal voltage."
     ],
     price: "$179 + $12/mo"
   },
@@ -121,21 +121,21 @@ export const solutionsData: Record<string, Solution> = {
     title: "LeakSpot",
     category: "06 / Resource Conservation",
     icon: "🌊",
-    description: "Saves thousands of gallons of wasted water. Evaluates pipe pressure baselines over standard operations to find hairline cracks in underground pipes.",
+    description: "Find hidden water leaks before the bill spikes. Listens to water flowing through your pipes to spot tiny drips or running water that shouldn't be there.",
     hardware: [
-      "1x Clamp-on High-Resolution Ultrasonic Pipe Transducer",
-      "1x Flow baseline analyzer box (solar panel bundle)",
-      "Stainless steel pipe mounting clamps"
+      "1x Clip-on Flow Sensor",
+      "1x Solar-powered analyzer box",
+      "Metal pipe mounting brackets"
     ],
     software: [
-      "Micro-flow continuous trickle algorithms",
-      "Water leakage volume estimation calculators",
-      "Continuous usage patterns overlay dashboards"
+      "Slow leak detection",
+      "Lost water estimates",
+      "Daily usage comparison charts"
     ],
     install: [
-      "Strap the ultrasound transducers around the exterior metal or PVC supply pipe.",
-      "Connect the transmitter cable run directly to the main solar gateway.",
-      "Complete the pipe dimension calibration settings inside the portal configuration page."
+      "Strap the flow sensor to the outside of your main water pipe.",
+      "Mount the solar box in direct sunlight.",
+      "Enter your pipe size in the app to calibrate it."
     ],
     price: "$299 + $20/mo"
   },
@@ -144,21 +144,21 @@ export const solutionsData: Record<string, Solution> = {
     title: "EnergySentry",
     category: "07 / Power & Consumption",
     icon: "🔋",
-    description: "Avoid costly peak-load electrical surcharges. EnergySentry advises scheduling shifts for high-power devices based on target regional time-of-use parameters.",
+    description: "Avoid expensive peak-hour electric bills. Tracks how much power your heavy equipment uses and suggests the cheapest times to run it.",
     hardware: [
-      "1x Triple-Phase Main Box Panel Monitoring Unit",
-      "3x 100A Split-Core Current Panel Clamps",
-      "1x Cellular system connection interface block"
+      "1x Main Electrical Panel Monitor",
+      "3x Heavy-duty Clip-on Sensors",
+      "1x Cellular hub"
     ],
     software: [
-      "Regional Peak tariff monitoring models",
-      "Daily load-shifting recommendation alerts",
-      "Real-time watt consumption gauges"
+      "Time-of-use cost tracking",
+      "Equipment scheduling advice",
+      "Live power usage meters"
     ],
     install: [
-      "Clamp the 100A probes over your mains breaker line interfaces.",
-      "Secure the master energy gateway box safely within your distribution hub.",
-      "Enter your local utility account structure parameters inside the portal interface."
+      "Clip the sensors over your main breaker wires.",
+      "Mount the box near your electrical panel.",
+      "Enter your utility company's pricing plan in the app."
     ],
     price: "$189 + $15/mo"
   },
@@ -167,21 +167,21 @@ export const solutionsData: Record<string, Solution> = {
     title: "HumidGuard",
     category: "08 / Storage Preservation",
     icon: "🌫️",
-    description: "Ensure valuable crop yields remain fresh and mold-free. HumidGuard monitors inner silo conditions to calculate storage safety scores.",
+    description: "Keep your stored crops fresh and mold-free. Monitors the deep temperature and humidity inside grain bins or hay sheds to prevent spoilage.",
     hardware: [
-      "1x High-Tensile Stainless steel grain spike sensor head",
-      "1x External canopy wireless transceiver pod",
-      "Weatherproof dynamic wire mounting bracket clips"
+      "1x Heavy-Duty Grain Probe Sensor",
+      "1x Wireless roof transmitter",
+      "Weatherproof mounting clips"
     ],
     software: [
-      "Deep grain core temp and moisture metrics",
-      "Molded hazard timeline forecasts",
-      "Aeration fan cycle suggestions tracker"
+      "Deep grain temperature tracking",
+      "Spoilage risk warnings",
+      "Aeration fan scheduling advice"
     ],
     install: [
-      "Insert the heavy-duty grain spike directly down into your grain silo structure.",
-      "Affix the external canopy radio safely onto the side utility structural panel.",
-      "Calibrate standard threshold targets matching your stored crop category parameters."
+      "Push the long probe directly into your stored grain.",
+      "Mount the wireless radio outside the bin.",
+      "Choose your crop type in the app to set safety alerts."
     ],
     price: "$229 + $18/mo"
   },
@@ -190,21 +190,21 @@ export const solutionsData: Record<string, Solution> = {
     title: "PumpLogic",
     category: "09 / Motor Diagnostic Systems",
     icon: "⚙️",
-    description: "Automated analysis of heavy motor behaviors. PumpLogic tracks physical vibration profiles and temperature variations to calculate dynamic health grades.",
+    description: "Automated checkups for heavy motors. Tracks physical vibration and heat to warn you when a machine is working too hard or about to fail.",
     hardware: [
-      "1x Multi-axis dynamic accelerometer pod",
-      "1x Dynamic chassis temperature thermal patch probe",
-      "1x High-efficiency backup local power backup unit"
+      "1x Magnetic Vibration Sensor",
+      "1x Magnetic Temperature Sensor",
+      "1x Battery-powered wireless hub"
     ],
     software: [
-      "Vibration harmonic analysis and imbalance logs",
-      "Motor casing thermal gradient maps",
-      "Automated replacement forecast scheduling"
+      "Vibration tracking logs",
+      "Motor heat alerts",
+      "Maintenance reminder scheduling"
     ],
     install: [
-      "Affix the mechanical vibration pod directly to your pump's drive motor head.",
-      "Strap the thermal probe closely onto the outer operational bearing shell.",
-      "Turn on the controller core and start the standard self-tuning calibration mode."
+      "Stick the magnetic vibration sensor onto your motor.",
+      "Stick the temperature sensor onto the bearing housing.",
+      "Turn it on and let it learn the machine's normal rhythm."
     ],
     price: "$149 + $10/mo"
   },
@@ -213,21 +213,21 @@ export const solutionsData: Record<string, Solution> = {
     title: "SiteSentinel",
     category: "10 / The Command Center",
     icon: "👁️",
-    description: "The supreme brain. Connects and coordinates your entire estate metrics, establishing dynamic conditions and logic flows to automate your entire homestead.",
+    description: "Your entire operation on one screen. Connects all your sensors into one easy-to-use dashboard, letting you set up simple rules to automate your farm.",
     hardware: [
-      "1x Unified central desktop/wall-mount control console",
-      "1x System mesh radio base hub booster",
-      "Master administrative key configurations kit"
+      "1x Main Control Screen (Wall or Desk mount)",
+      "1x Wireless Signal Booster",
+      "Master admin access keys"
     ],
     software: [
-      "Universal multi-device data map and live alerts dashboard",
-      "Custom conditions rule trigger engine (If/Then macros)",
-      "Complete local area exportable safety and compliance audit files"
+      "Full property map with live alerts",
+      "Simple If/Then automation rules",
+      "Downloadable reports for inspectors"
     ],
     install: [
-      "Mount the master dashboard console securely in your home base or central office.",
-      "Power up the device to automatically mesh with any active sensors on the property.",
-      "Access the interactive interface to define custom rules for all assets."
+      "Plug the screen in anywhere in your house or office.",
+      "It automatically finds all other sensors on your property.",
+      "Open the dashboard to set up your custom alerts."
     ],
     price: "$349 + $35/mo"
   }
