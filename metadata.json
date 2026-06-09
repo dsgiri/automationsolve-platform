@@ -1,0 +1,6 @@
+{
+  "name": "AutomationSolve",
+  "description": "Industrial intelligence and low-touch DIY asset monitoring for infrastructure.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
