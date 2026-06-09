@@ -2,47 +2,47 @@ import { useState, useEffect } from 'react';
 
 const DASHBOARDS = [
   {
-    id: "PUMP_ALPHA",
+    id: "Main Water Pump",
     logs: [
-      { text: "> Connecting to remote pump...", classes: "opacity-60" },
-      { text: "> Data stream secured. Receiving metrics.", classes: "opacity-80" },
-      { text: "> STATUS: ACTIVE", classes: "text-white mt-4" }
+      { text: "> Connecting to pump monitor...", classes: "opacity-60" },
+      { text: "> Connection secured. Receiving data.", classes: "opacity-80" },
+      { text: "> STATUS: ONLINE", classes: "text-white mt-4" }
     ],
     metrics: [
-      { label: "Flow Rate (GPM)", value: "3,842", color: "text-orange-500" },
-      { label: "Pressure (PSI)", value: "115.4", color: "text-white" },
-      { label: "Vibration", value: "1.2%", color: "text-white" },
-      { label: "Status", value: "NOMINAL", color: "text-green-500", animate: true }
+      { label: "Water Flow (GPM)", value: "3,842", color: "text-orange-500" },
+      { label: "Water Pressure (PSI)", value: "115.4", color: "text-white" },
+      { label: "Motor Health", value: "98%", color: "text-white" },
+      { label: "Status", value: "GOOD", color: "text-green-500", animate: true }
     ],
     graphType: "pulse"
   },
   {
-    id: "BARN_CLIMATE_02",
+    id: "Barn Climate Monitor",
     logs: [
-      { text: "> Checking remote sensors...", classes: "opacity-60" },
-      { text: "> Warning: Sensor node 4 signal weak. Retrying...", classes: "opacity-80" },
-      { text: "> CLIMATE MATRIX CONNECTED", classes: "text-white mt-4" }
+      { text: "> Checking barn sensors...", classes: "opacity-60" },
+      { text: "> Sensors reporting normally.", classes: "opacity-80" },
+      { text: "> CLIMATE SYSTEM ONLINE", classes: "text-white mt-4" }
     ],
     metrics: [
-      { label: "Internal Temp (°C)", value: "38.4", color: "text-orange-500" },
-      { label: "Outside Temp (°C)", value: "24.1", color: "text-white" },
+      { label: "Inside Temp (°F)", value: "72.4", color: "text-orange-500" },
+      { label: "Outside Temp (°F)", value: "85.1", color: "text-white" },
       { label: "Humidity (%)", value: "62.0", color: "text-white" },
-      { label: "Status", value: "ELEVATED", color: "text-yellow-500", animate: true }
+      { label: "Status", value: "WARM", color: "text-yellow-500", animate: true }
     ],
     graphType: "stepped"
   },
   {
-    id: "MAIN_POWER_GRID",
+    id: "Main Breaker Panel",
     logs: [
-      { text: "> Power grid synced.", classes: "opacity-60" },
-      { text: "> Scanning power lines for issues...", classes: "opacity-80" },
-      { text: "> LOAD BALANCED ACROSS SYSTEM", classes: "text-white mt-4" }
+      { text: "> Power monitor connected.", classes: "opacity-60" },
+      { text: "> Scanning daily usage...", classes: "opacity-80" },
+      { text: "> POWER USAGE NORMAL", classes: "text-white mt-4" }
     ],
     metrics: [
-      { label: "Current Use (kW)", value: "482.5", color: "text-orange-500" },
-      { label: "Peak Use (kW)", value: "512.0", color: "text-white" },
-      { label: "Grid Freq (Hz)", value: "59.9", color: "text-white" },
-      { label: "Status", value: "LOCKED", color: "text-green-500", animate: true }
+      { label: "Current Draw (kW)", value: "24.5", color: "text-orange-500" },
+      { label: "Daily Peak (kW)", value: "32.0", color: "text-white" },
+      { label: "Est. Daily Cost", value: "$14.20", color: "text-white" },
+      { label: "Status", value: "GOOD", color: "text-green-500", animate: true }
     ],
     graphType: "bars"
   }
@@ -52,21 +52,20 @@ function renderGraph(type: string) {
   if (type === 'pulse') {
     return (
       <svg viewBox="0 0 100 40" className="w-full h-full stroke-orange-500 fill-none" preserveAspectRatio="none">
-        <path d="M0,20 Q10,10 20,20 T40,20 T60,20 T80,20 T100,20" strokeWidth="1" className="opacity-50" />
-        <path d="M0,20 L10,20 L15,10 L25,30 L30,20 L100,20" strokeWidth="1.5" className="animate-[pulse_2s_ease-in-out_infinite]" />
+        <path d="M0,35 Q20,35 40,20 T70,10 T100,25" strokeWidth="2" className="opacity-90" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M0,35 Q20,35 40,20 T70,10 T100,25" strokeWidth="6" className="opacity-20 animate-pulse" strokeLinecap="round" strokeLinejoin="round" />
       </svg>
     );
   } else if (type === 'stepped') {
     return (
       <svg viewBox="0 0 100 40" className="w-full h-full stroke-yellow-500 fill-none" preserveAspectRatio="none">
-        <path d="M0,35 L10,35 L10,25 L25,25 L25,15 L45,15 L45,28 L60,28 L60,10 L80,10 L80,20 L100,20" strokeWidth="1.5" className="opacity-80" />
-        <path d="M0,35 L10,35 L10,25 L25,25 L25,15 L45,15 L45,28 L60,28 L60,10 L80,10 L80,20 L100,20" strokeWidth="3" className="opacity-20 translate-y-1" />
+        <path d="M0,30 L20,30 L20,15 L40,15 L40,25 L60,25 L60,10 L80,10 L80,20 L100,20" strokeWidth="2" className="opacity-90" strokeLinecap="square" strokeLinejoin="miter" />
       </svg>
     );
   } else if (type === 'bars') {
     return (
-      <svg viewBox="0 0 100 40" className="w-full h-full stroke-orange-500 fill-none" preserveAspectRatio="none">
-        <path d="M5,40 L5,25 M15,40 L15,10 M25,40 L25,30 M35,40 L35,15 M45,40 L45,20 M55,40 L55,5 M65,40 L65,25 M75,40 L75,10 M85,40 L85,15 M95,40 L95,20" strokeWidth="3" className="opacity-80" strokeLinecap="square" />
+      <svg viewBox="0 0 100 40" className="w-full h-full stroke-white fill-none" preserveAspectRatio="none">
+        <path d="M10,40 L10,25 M30,40 L30,10 M50,40 L50,15 M70,40 L70,5 M90,40 L90,20" strokeWidth="6" className="opacity-100" strokeLinecap="square" />
       </svg>
     );
   }
@@ -94,20 +93,20 @@ export function Hero() {
         <div className="lg:col-span-7">
           <div className="inline-flex items-center gap-3 px-4 py-1.5 bg-orange-500/10 border border-orange-500/30 text-orange-500 font-mono text-xs font-bold mb-8 uppercase tracking-widest">
             <div className="w-2 h-2 bg-orange-500 animate-pulse"></div>
-            STATUS // SYSTEM ACTIVE
+            SYSTEM ONLINE // READY TO MONITOR
           </div>
           
           <h1 className="text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-black mb-6 md:mb-8 leading-[1.1] tracking-tighter text-white uppercase">
-            Infrastructure <br className="hidden sm:block" />
-            <span className="text-orange-500">Control.</span>
+            Farm & Ranch <br className="hidden sm:block" />
+            <span className="text-orange-500">Monitoring.</span>
           </h1>
           
           <p className="text-base md:text-lg lg:text-xl text-neutral-400 font-mono max-w-2xl mb-8 md:mb-12 leading-relaxed">
-            {'>'} Industrial-grade reliability for rural and homestead operations. 
+            {'>'} Reliable monitoring for your farm, ranch, or homestead. 
             <br className="hidden md:block" />
-            {'>'} Monitor critical hardware non-invasively. 
+            {'>'} Keep an eye on pumps, power, and water from your phone. 
             <br className="hidden md:block" />
-            {'>'} Zero complex wiring. Absolute command.
+            {'>'} Easy DIY installation. Complete peace of mind.
           </p>
           
           <div className="flex flex-col sm:flex-row flex-wrap gap-4 md:gap-6 font-mono font-bold uppercase text-sm">

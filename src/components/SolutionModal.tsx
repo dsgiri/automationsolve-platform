@@ -84,13 +84,13 @@ export function SolutionModal({ solution, isOpen, onClose }: SolutionModalProps)
                   <div className="text-3xl font-black tracking-tighter text-white">{solution.price}</div>
                 </div>
                 <span className="px-3 py-1 bg-green-500/10 border border-green-500/30 text-green-500 font-mono text-[10px] font-bold uppercase tracking-wider ml-4 text-right">
-                  Compliance Shield<br/>Included
+                  Farm & Ranch<br/>Tested
                 </span>
               </div>
               <p className="text-xs font-mono text-neutral-500 mb-8 leading-relaxed">
-                {'>'} Cellular coverage baseline injected.<br/>
-                {'>'} Auto-firmware optimizations active.<br/>
-                {'>'} Offline robust buffering included.
+                {'>'} Cellular connection included.<br/>
+                {'>'} Automatic software updates.<br/>
+                {'>'} Keeps working if internet goes out.
               </p>
               <a href="https://solve.ruralutilitycost.com" target="_blank" rel="noopener noreferrer" className="w-full text-center bg-white hover:bg-neutral-200 text-black font-bold uppercase tracking-widest font-mono py-4 px-6 transition-all block">
                 [ GET THIS KIT ]
