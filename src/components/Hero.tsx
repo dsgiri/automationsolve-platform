@@ -85,37 +85,32 @@ export function Hero() {
   const activeDash = DASHBOARDS[activeIndex];
 
   return (
-    <header className="max-w-7xl mx-auto px-4 md:px-8 pt-16 pb-20 md:pt-24 md:pb-32 w-full border-b border-neutral-900 relative">
+    <header className="max-w-7xl mx-auto px-4 md:px-8 pt-16 pb-16 md:pt-24 md:pb-24 w-full border-b border-neutral-900 relative">
       <div className="absolute top-0 right-8 w-px h-full bg-neutral-900/50 hidden md:block"></div>
       <div className="absolute top-0 right-32 w-px h-full bg-neutral-900/50 hidden lg:block"></div>
 
-      <div className="lg:grid lg:grid-cols-12 lg:gap-16 items-center">
+      <div className="lg:grid lg:grid-cols-12 lg:gap-16 items-center mb-16">
         <div className="lg:col-span-7">
           <div className="inline-flex items-center gap-3 px-4 py-1.5 bg-orange-500/10 border border-orange-500/30 text-orange-500 font-mono text-xs font-bold mb-8 uppercase tracking-widest">
             <div className="w-2 h-2 bg-orange-500 animate-pulse"></div>
             SYSTEM ONLINE // READY TO MONITOR
           </div>
           
-          <h1 className="text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-black mb-6 md:mb-8 leading-[1.1] tracking-tighter text-white uppercase">
-            Farm & Ranch <br className="hidden sm:block" />
-            <span className="text-orange-500">Monitoring.</span>
+          <h1 className="text-4xl sm:text-5xl md:text-7xl font-black mb-6 md:mb-8 leading-[1.1] tracking-tighter text-white uppercase text-left">
+            Remote monitoring for farms, ranches, and homesteads.
           </h1>
           
-          <p className="text-base md:text-lg lg:text-xl text-neutral-400 font-mono max-w-2xl mb-8 md:mb-12 leading-relaxed">
-            {'>'} Reliable monitoring for your farm, ranch, or homestead. 
-            <br className="hidden md:block" />
-            {'>'} Keep an eye on pumps, power, and water from your phone. 
-            <br className="hidden md:block" />
-            {'>'} Easy DIY installation. Complete peace of mind.
+          <p className="text-base md:text-lg lg:text-xl text-neutral-400 font-sans max-w-2xl mb-8 md:mb-12 leading-relaxed text-left">
+            Monitor pumps, water, power, climate, gates, and remote assets from your phone. Catch problems early, reduce drive-outs, and protect critical infrastructure.
           </p>
           
           <div className="flex flex-col sm:flex-row flex-wrap gap-4 md:gap-6 font-mono font-bold uppercase text-sm">
             <a href="#suite" className="bg-orange-500 text-black border-2 border-orange-500 px-6 py-3 md:px-8 md:py-4 hover:bg-transparent hover:text-orange-500 transition-all shadow-[4px_4px_0_0_rgba(249,115,22,1)] hover:shadow-none hover:translate-x-[4px] hover:translate-y-[4px] text-center w-full sm:w-auto">
               [ View Hardware Kits ]
             </a>
-            <button className="bg-transparent text-white border-2 border-neutral-700 hover:border-white px-6 py-3 md:px-8 md:py-4 transition-all text-center w-full sm:w-auto">
-              Learn More
-            </button>
+            <a href="#how-it-works" className="bg-transparent text-white border-2 border-neutral-700 hover:border-white px-6 py-3 md:px-8 md:py-4 transition-all text-center w-full sm:w-auto">
+              Learn How It Works
+            </a>
           </div>
         </div>
 
@@ -170,6 +165,26 @@ export function Hero() {
               </div>
             </div>
           </div>
+        </div>
+      </div>
+
+      {/* Trust Strip */}
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8 pt-8 border-t border-neutral-900/50">
+        <div className="flex items-center gap-3">
+          <div className="w-1.5 h-1.5 bg-neutral-600 rounded-full"></div>
+          <span className="text-sm font-mono text-neutral-400 uppercase tracking-wider">DIY Installation</span>
+        </div>
+        <div className="flex items-center gap-3">
+          <div className="w-1.5 h-1.5 bg-neutral-600 rounded-full"></div>
+          <span className="text-sm font-mono text-neutral-400 uppercase tracking-wider">Cellular/Satellite-Ready</span>
+        </div>
+        <div className="flex items-center gap-3">
+          <div className="w-1.5 h-1.5 bg-neutral-600 rounded-full"></div>
+          <span className="text-sm font-mono text-neutral-400 uppercase tracking-wider">Built for Remote Properties</span>
+        </div>
+        <div className="flex items-center gap-3">
+          <div className="w-1.5 h-1.5 bg-orange-500 rounded-full animate-pulse shadow-[0_0_8px_rgba(249,115,22,0.6)]"></div>
+          <span className="text-sm font-mono text-white font-bold uppercase tracking-wider">Real-Time Alerts</span>
         </div>
       </div>
     </header>

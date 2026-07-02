@@ -10,6 +10,7 @@ import { ComplianceShield } from './pages/ComplianceShield';
 import { InsightsPump } from './pages/InsightsPump';
 import { FaultDetection } from './pages/FaultDetection';
 import { SensorRangeChecker } from './pages/SensorRangeChecker';
+import { RemoteWaterMonitoring } from './pages/RemoteWaterMonitoring';
 import { solutionsData } from './data';
 import { Solution } from './types';
 
@@ -40,6 +41,7 @@ export default function App() {
           <Route path="/insights/well-pump-short-cycling" element={<InsightsPump />} />
           <Route path="/fault-detection" element={<FaultDetection />} />
           <Route path="/sensor-range-checker" element={<SensorRangeChecker />} />
+          <Route path="/remote-water-monitoring" element={<RemoteWaterMonitoring onOpenModal={handleOpenModal} />} />
         </Routes>
 
         <Footer />
