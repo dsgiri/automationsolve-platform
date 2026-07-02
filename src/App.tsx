@@ -8,6 +8,8 @@ import { Terms } from './pages/Terms';
 import { Privacy } from './pages/Privacy';
 import { ComplianceShield } from './pages/ComplianceShield';
 import { InsightsPump } from './pages/InsightsPump';
+import { FaultDetection } from './pages/FaultDetection';
+import { SensorRangeChecker } from './pages/SensorRangeChecker';
 import { solutionsData } from './data';
 import { Solution } from './types';
 
@@ -36,6 +38,8 @@ export default function App() {
           <Route path="/privacy" element={<Privacy />} />
           <Route path="/compliance-shield" element={<ComplianceShield />} />
           <Route path="/insights/well-pump-short-cycling" element={<InsightsPump />} />
+          <Route path="/fault-detection" element={<FaultDetection />} />
+          <Route path="/sensor-range-checker" element={<SensorRangeChecker />} />
         </Routes>
 
         <Footer />

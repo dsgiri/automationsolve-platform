@@ -9,6 +9,8 @@ export function Footer() {
         </div>
         <div className="flex flex-wrap items-center justify-center gap-6 text-xs font-semibold uppercase tracking-widest">
           <Link to="/insights/well-pump-short-cycling" className="hover:text-white transition-colors">[ Field Guide ]</Link>
+          <Link to="/fault-detection" className="hover:text-white transition-colors">[ Fault Detection ]</Link>
+          <Link to="/sensor-range-checker" className="hover:text-white transition-colors">[ Sensor Range Checker ]</Link>
           <a href="mailto:contact@automationsolve.com" className="hover:text-white transition-colors">[ Contact Us ]</a>
           <Link to="/terms" className="hover:text-white transition-colors">[ Terms ]</Link>
           <Link to="/privacy" className="hover:text-white transition-colors">[ Privacy ]</Link>
